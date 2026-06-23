@@ -1,0 +1,28 @@
+{
+  "claim_type": "public_runx_troubleshooting_guide",
+  "public_url": "https://github.com/bodoo26/runx-receipt-verification-guide",
+  "publication_status": "published",
+  "runx_link_found": true,
+  "summary": "A standalone, reproducible guide that helps runx users generate a signed harness receipt, configure an explicit verification key, inspect the machine verdict, and distinguish malformed receipts from missing trust material.",
+  "audience": [
+    "new runx users",
+    "open-source contributors",
+    "skill authors",
+    "maintainers reviewing receipt evidence"
+  ],
+  "why_the_action_is_allowed_in_that_venue": "The planned GitHub repository is owned by the author and is intended specifically for an original technical guide and runnable smoke test. GitHub repositories permit project documentation, examples, and links to related open-source projects.",
+  "observations": [
+    "README.md links directly to https://runx.ai and https://github.com/runxhq/runx and explains runx receipts in concrete terms.",
+    "scripts/runx-receipt-smoke.sh creates an isolated read-only cli-tool skill and runs one deterministic harness case.",
+    "The smoke script generates a fresh ephemeral 32-byte Ed25519 seed and derives the matching public key with Node.js built-in crypto.",
+    "The verification command supplies RUNX_RECEIPT_VERIFY_KID and RUNX_RECEIPT_VERIFY_ED25519_PUBLIC_KEY_BASE64 explicitly rather than treating a well-formed signature as trusted by default.",
+    "The self-check requires valid digest, content address, production signature mode, valid signature status, and an empty findings array.",
+    "The guide includes actionable diagnostics for incomplete signing variables, missing verification keys, key mismatches, and changed receipt content."
+  ],
+  "local_validation": {
+    "status": "passed",
+    "command": "./scripts/runx-receipt-smoke.sh",
+    "runx_cli_version": "runx-cli 0.6.13",
+    "result": "Harness passed one case; receipt digest, content address, and production Ed25519 signature all verified with no findings."
+  }
+}
