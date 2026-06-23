@@ -10,7 +10,7 @@
     "skill authors",
     "maintainers reviewing receipt evidence"
   ],
-  "why_the_action_is_allowed_in_that_venue": "The planned GitHub repository is owned by the author and is intended specifically for an original technical guide and runnable smoke test. GitHub repositories permit project documentation, examples, and links to related open-source projects.",
+  "why_the_action_is_allowed_in_that_venue": "The public GitHub repository is owned by the author and exists specifically for this original technical guide and runnable smoke test. GitHub repositories permit project documentation, examples, and links to related open-source projects.",
   "observations": [
     "README.md links directly to https://runx.ai and https://github.com/runxhq/runx and explains runx receipts in concrete terms.",
     "scripts/runx-receipt-smoke.sh creates an isolated read-only cli-tool skill and runs one deterministic harness case.",

@@ -11,13 +11,13 @@
 
 ## Where It Will Live
 
-The intended public home is:
+The public home is:
 
 <https://github.com/bodoo26/runx-receipt-verification-guide>
 
-The repository is currently local-only. Publication will happen separately
-after local review, so the evidence records `publication_status` as `pending`
-instead of claiming the URL is already live.
+The repository is publicly reachable without authentication. Its evidence
+records `publication_status` as `published`, and the report and evidence links
+are pinned to an immutable commit for review.
 
 ## Why This Is Authentic Support
 
