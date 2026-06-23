@@ -11,9 +11,7 @@
 
 ## Where It Will Live
 
-The public home is:
-
-<https://github.com/bodoo26/runx-receipt-verification-guide>
+The public home is `https://github.com/bodoo26/runx-receipt-verification-guide`.
 
 The repository is publicly reachable without authentication. Its evidence
 records `publication_status` as `published`, and the report and evidence links
